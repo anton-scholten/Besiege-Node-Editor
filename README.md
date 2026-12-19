@@ -1,8 +1,8 @@
 # Besiege Node Editor
 
-<img src="NodeEditor/Resources/Thumbnail.png" alt="thumbnail" width="200" align="right">
+<img src="NodeEditor/Resources/Thumbnail.png" alt="Besiege Node Editor mod logo" width="200" align="right">
 
-A node editor for [Besiege](https://store.steampowered.com/app/346010/Besiege/) logic gates.
+A node editor mod for [Besiege](https://store.steampowered.com/app/346010/Besiege/) logic gates.
 This makes it much faster and easier to build circuits and use variables.
 Variables are created on the fly when connecting nodes (logic gates, timers, inputs/outputs) so you do not have to worry about it.
 You can import existing logic gates and timers from your machine into the node editor, work inside of it, and export the node editor layout to Besiege logic gates and timers.
