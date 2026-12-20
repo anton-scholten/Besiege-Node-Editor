@@ -12,6 +12,8 @@ Access the node editor using the **Computer** block, or edit many timers at once
 **[UI Factory](https://steamcommunity.com/sharedfiles/filedetails/?id=2913469777)** (workshop item `2913469777`) is needed for all UI.
 Without it, the blocks should still run the logic but cannot be edited.
 
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3802714761)**
+
 <br clear="right">
 
 ## Install
